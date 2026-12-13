@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "online.nafezly.mishwar",
+      "sha256_cert_fingerprints": ["7E:BF:4C:DF:59:C1:B4:E0:5C:BD:51:C1:A7:40:A3:5B:9D:59:06:F2:8B:7F:53:DB:5F:09:1C:3D:BF:6D:0C:B4"]
+    }
+  }
+]
